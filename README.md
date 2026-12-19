@@ -27,10 +27,10 @@ I design and build apps for Windows, Mac and the web. Right now that's mostly **
       <p><sub>Three.js · JavaScript · CSS</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/purevices/sir-rhaelys-bakery"><img src="images/bakery-math.png" alt="Sir Rhaelys Bakery title slide with a large chocolate chip cookie" width="100%"></a>
-      <h3><a href="https://github.com/purevices/sir-rhaelys-bakery">Sir Rhaelys Bakery</a></h3>
-      <p>A math presentation that runs like a small business. One cookie rolls through ten scenes as you scroll, with working calculators.</p>
-      <p><sub>React · TypeScript · Tailwind CSS</sub></p>
+      <a href="https://github.com/purevices/better-download-manager"><img src="images/better-download-manager.png" alt="Better Download Manager in black and white, with three downloads in progress and a details panel" width="100%"></a>
+      <h3><a href="https://github.com/purevices/better-download-manager">Better Download Manager</a></h3>
+      <p>A free download manager for Windows. Multiple connections per file, resume that survives crashes and expired links, and spring animations in black and white.</p>
+      <p><sub>Rust · Tauri · React · TypeScript</sub></p>
     </td>
   </tr>
 </table>
