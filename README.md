@@ -27,7 +27,7 @@ I design and build apps for Windows, Mac and the web. Right now that's mostly **
       <p><sub>Three.js · JavaScript · CSS</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/purevices/better-download-manager"><img src="images/better-download-manager.png" alt="Better Download Manager in black and white, with three downloads in progress and a details panel" width="100%"></a>
+      <a href="https://github.com/purevices/better-download-manager"><img src="images/better-download-manager.png" alt="Better Download Manager logo, a download arrow inside a progress ring, above the tagline A free, fast download manager for Windows" width="100%"></a>
       <h3><a href="https://github.com/purevices/better-download-manager">Better Download Manager</a></h3>
       <p>A free download manager for Windows. Multiple connections per file, resume that survives crashes and expired links, and spring animations in black and white.</p>
       <p><sub>Rust · Tauri · React · TypeScript</sub></p>
