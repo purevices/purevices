@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+I build apps for Windows, macOS, and the web.
+
 <h3>Selected work &nbsp; <sub>作品</sub></h3>
 
 <p>
