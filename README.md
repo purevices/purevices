@@ -1,36 +1,21 @@
 <p align="center">
-  <img src="images/banner.png" width="100%" alt="ピュアヴァイシズ — purevices">
+  <picture>
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/purevices/purevices/main/images/purevices-mobile.webp">
+    <img src="images/purevices.webp" width="100%" alt="purevices — ピュアヴァイシズ">
+  </picture>
 </p>
 
-<p align="center">I build apps for Windows, macOS and the web.</p>
+<h3>Selected work &nbsp; <sub>作品</sub></h3>
 
-<br>
+<p>
+  <a href="https://github.com/purevices/better-download-manager">
+    <picture>
+      <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/purevices/purevices/main/images/better-download-manager-landscape-mobile.webp">
+      <img src="images/better-download-manager-landscape.webp" width="100%" alt="Better Download Manager — Rust, Tauri, React, TypeScript">
+    </picture>
+  </a>
+</p>
 
-<h3>「作品」 <sub>work</sub></h3>
+A free download manager for Windows. Replace an expired link without losing your progress.
 
-<table>
-  <tr>
-    <td width="42%">
-      <a href="https://github.com/purevices/better-download-manager"><img src="images/better-download-manager.png" width="100%" alt="Better Download Manager"></a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/purevices/better-download-manager">Better Download Manager</a></h3>
-      <p>A free Windows app that downloads files over multiple connections. Resume where you left off, even after a crash or an expired link.</p>
-      <p><sub>Rust · Tauri · React · TypeScript</sub></p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<h3>「技術」 <sub>stack</sub></h3>
-
-&nbsp;&nbsp; Desktop &nbsp; · &nbsp; Rust, Tauri, Swift <br>
-&nbsp;&nbsp; Web &nbsp; · &nbsp; TypeScript, React, Next.js, WebGL
-
-<br>
-<br>
-
-<h3>「連絡」 <sub>contact</sub></h3>
-
-&nbsp;&nbsp; <a href="https://github.com/purevices/better-download-manager/issues">Better Download Manager issues</a> &nbsp; · &nbsp; Bug reports and feature requests
+[Download](https://github.com/purevices/better-download-manager/releases/latest) &nbsp; · &nbsp; [Source code](https://github.com/purevices/better-download-manager) &nbsp; · &nbsp; [Issues](https://github.com/purevices/better-download-manager/issues)
